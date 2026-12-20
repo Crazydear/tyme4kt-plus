@@ -42,7 +42,7 @@ class TwelveStar: LoopTyme {
 
         @JvmStatic
         fun fromSixtyCycle(parent: SixtyCycle, base: SixtyCycle): TwelveStar {
-            return fromIndex(base.getEarthBranch().index + (8 - parent.getEarthBranch().index % 6) * 2)
+            return TwelveStar(base.getEarthBranch().index + (8 - parent.getEarthBranch().index % 6) * 2)
         }
 
         @JvmStatic

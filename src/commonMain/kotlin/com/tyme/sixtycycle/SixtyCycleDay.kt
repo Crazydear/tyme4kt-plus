@@ -125,7 +125,7 @@ class SixtyCycleDay: AbstractTyme {
      * @return 方位
      */
     fun getJupiterDirection(): Direction {
-        return Direction.dayJupiter(sixtyCycleMonth.sixtyCycleYear.jupiterDirection, day)
+        return Direction.dayJupiter(sixtyCycleMonth.sixtyCycleYear.getJupiterDirection(), day)
     }
 
     /**

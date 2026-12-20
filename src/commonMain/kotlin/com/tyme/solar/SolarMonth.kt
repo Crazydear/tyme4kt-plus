@@ -71,14 +71,14 @@ class SolarMonth(year: Int, month: Int): AbstractMonth(year, month) {
      */
     fun getDays(): List<SolarDay> {
         if (1582 == year && 10 == month) {
-            val l: MutableList<SolarDay> = ArrayList()
-            for (i in 1..4) {
-                l.add(SolarDay(year, month, i))
+            return buildList(21) {
+                for (i in 1..4) {
+                    add(SolarDay(year, month, i))
+                }
+                for (i in 15..31) {
+                    add(SolarDay(year, month, i))
+                }
             }
-            for (i in 15..31) {
-                l.add(SolarDay(year, month, i))
-            }
-            return l
         }
         return buildDays { i ->
             SolarDay(year, month, i)

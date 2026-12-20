@@ -84,7 +84,7 @@ class TwentyEightStar: LoopTyme {
 
         @JvmStatic
         fun fromDay(day: SixtyCycle, week: Week): TwentyEightStar {
-            return fromIndex(10 + 8 * week.index - 7 * day.getEarthBranch().index)
+            return TwentyEightStar(10 + 8 * week.index - 7 * day.getEarthBranch().index)
         }
     }
 }

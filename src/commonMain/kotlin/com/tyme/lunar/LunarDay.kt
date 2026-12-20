@@ -113,7 +113,7 @@ class LunarDay(year: Int, month: Int, day: Int): AbstractDay(year, month, day) {
      * @return 方位
      */
     fun getJupiterDirection(): Direction {
-        return Direction.dayJupiter(LunarYear(year).jupiterDirection, getSixtyCycle())
+        return Direction.dayJupiter(LunarYear(year).getJupiterDirection(), getSixtyCycle())
     }
 
     /**

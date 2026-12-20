@@ -7,9 +7,7 @@ package com.tyme.unit
  */
 abstract class AbstractMonth(year: Int, month: Int): MonthUnit(year, month) {
     /**
-     * 月
-     *
-     * @return 月，当月为闰月时，返回负数，如-2代表闰二月
+     * 月，当月为闰月时，返回负数，如-2代表闰二月
      */
     open val monthValue: Int
         get() = month

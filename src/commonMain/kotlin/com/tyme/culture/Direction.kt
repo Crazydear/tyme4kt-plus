@@ -52,12 +52,25 @@ class Direction: LoopTyme {
             return Direction(name)
         }
 
+        /**
+         * 月太岁方位
+         *
+         * @param month 月干支
+         * @return 太岁方位
+         */
         @JvmStatic
         fun monthJupiter(month: SixtyCycle): Direction {
             val n: Int = intArrayOf(7, -1, 1, 3)[month.getEarthBranch().next(-2).index % 4]
             return if (n == -1) month.getHeavenStem().getDirection() else Direction(n)
         }
 
+        /**
+         * 日太岁方位
+         *
+         * @param yearJupiter 年太岁方位
+         * @param day 日干支
+         * @return 太岁方位
+         */
         @JvmStatic
         fun dayJupiter(yearJupiter: Direction, day: SixtyCycle): Direction {
             val index: Int = day.index

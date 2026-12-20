@@ -97,7 +97,7 @@ abstract class LoopTyme: AbstractTyme {
      * 到目标索引的步数
      *
      * @param targetIndex 目标索引
-     * @return 步数(>=0)
+     * @return 步数(≥0)
      */
     fun stepsTo(targetIndex: Int): Int {
         return indexOf(targetIndex - index)
@@ -107,7 +107,7 @@ abstract class LoopTyme: AbstractTyme {
      * 到目标索引的步数（从右往左逆序）
      *
      * @param targetIndex 目标索引
-     * @return 步数（<=0）
+     * @return 步数（≤0）
      */
     fun stepsBackTo(targetIndex: Int): Int {
         val n = getSize()
@@ -118,7 +118,7 @@ abstract class LoopTyme: AbstractTyme {
      * 到目标索引的最少步数
      *
      * @param targetIndex 目标索引
-     * @return 步数（从左往右顺序>=0，从右往左逆序<=0）
+     * @return 步数（从左往右顺序≥0，从右往左逆序≤0）
      */
     fun stepsCloseTo(targetIndex: Int): Int {
         val d1: Int = stepsTo(targetIndex)
